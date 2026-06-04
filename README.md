@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently working on [API-Aggregator](https://github.com/AdrianJJim/springboot-api-aggregator)
 
-- 🌱 I’m currently learning **SpringBoot**
+- 🌱 I’m currently learning **React.js**
 
 - 📫 How to reach me: **adrijj2004@gmail.com**
 
