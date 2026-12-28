@@ -7,7 +7,7 @@
 
 ---
 
-- 🔭 I’m currently working on [API-Aggregator](https://github.com/AdrianJJim/springboot-api-aggregator)
+- 🔭 I’m currently working on [Lexora](https://github.com/AdrianJJim/lexora)
 
 - 🌱 I’m currently learning **React.js**
 
