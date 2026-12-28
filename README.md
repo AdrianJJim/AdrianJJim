@@ -9,6 +9,8 @@
 
 - 🔭 I’m currently working on [Lexora](https://github.com/AdrianJJim/lexora)
 
+- 👨‍💻 Personal Website: **[Portfolio](https://adrianjjim.github.io/portfolio/)**
+
 - 🌱 I’m currently learning **React.js**
 
 - 📫 How to reach me: **adrijj2004@gmail.com**
